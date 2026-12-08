@@ -336,7 +336,7 @@ Game engine with full rule enforcement and AI.
 | | Degree | School | GPA | Dates |
 |:-:|---|---|:-:|:-:|
 | 🎓 | **M.S. Applied Data Intelligence** | San José State University | 3.7 / 4.0 | Jan 2026 – May 2028 |
-| 💻 | **B.S. Computer Science** | D'Youville University | 3.6 / 4.0 | Sep 2019 – Aug 2023 |
+| 💻 | **B.S. Computer Science** | Dalhousie University | 3.6 / 4.0 | Sep 2019 – Aug 2023 |
 
 ---
 
