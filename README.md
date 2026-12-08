@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:reetirajesh.shah@sjsu.edu"><img src="https://img.shields.io/badge/Email-reetirajesh.shah%40sjsu.edu-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:reetibrijesh.shah@sjsu.edu"><img src="https://img.shields.io/badge/Email-reetirajesh.shah%40sjsu.edu-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/reeti-shah2212"><img src="https://img.shields.io/badge/LinkedIn-reeti--shah2212-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/ReetiShah"><img src="https://img.shields.io/badge/GitHub-ReetiShah-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <img src="https://komarev.com/ghpvc/?username=ReetiShah&style=for-the-badge&color=2CB1BC&label=PROFILE+VIEWS" alt="Profile views"/>
