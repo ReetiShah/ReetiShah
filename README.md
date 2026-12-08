@@ -10,11 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:reetibrijesh.shah@sjsu.edu"><img src="https://img.shields.io/badge/Email-reetirajesh.shah%40sjsu.edu-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:reetibrijesh.shah@sjsu.edu"><img src="https://img.shields.io/badge/Email-reetibrijesh.shah%40sjsu.edu-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/reeti-shah2212"><img src="https://img.shields.io/badge/LinkedIn-reeti--shah2212-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/ReetiShah"><img src="https://img.shields.io/badge/GitHub-ReetiShah-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=ReetiShah&style=for-the-badge&color=2CB1BC&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+  <a href="https://github.com/ReetiShah"><img src="https://img.shields.io/badge/GitHub-ReetiShah-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/🎯%20Open%20to-Summer%202027%20Internships-16C79A?style=flat-square" alt="Open to internships"/>
@@ -342,23 +340,6 @@ Game engine with full rule enforcement and AI.
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ReetiShah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ReetiShah&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ReetiShah&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ReetiShah&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
-</p>
-
----
-
 ## 📫 Let's Connect
 
 <p align="center">
@@ -367,7 +348,7 @@ Game engine with full rule enforcement and AI.
 </p>
 
 <p align="center">
-  <a href="mailto:reetirajesh.shah@sjsu.edu"><img src="https://img.shields.io/badge/Say%20Hello-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:reetibrijesh.shah@sjsu.edu"><img src="https://img.shields.io/badge/Say%20Hello-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/reeti-shah2212"><img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/ReetiShah?tab=repositories"><img src="https://img.shields.io/badge/Browse%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
