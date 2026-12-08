@@ -1,6 +1,3 @@
-I’ll use the resume details you provided to draft a polished README, while keeping it truthful and easy to customize.```markdown name=README.md
-<div align="center">
-
 # Reeti Shah
 
 ### Applied Data Intelligence · Backend Engineering · Full-Stack Development
